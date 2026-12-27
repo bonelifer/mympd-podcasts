@@ -5,6 +5,8 @@ from the myMPD Scripts menu, the Home screen, or the player. Podcasts work
 like the stations in the other myMPD pickers: choose a favorite, then pick an
 episode. MPD plays the episode's audio directly.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 ## Docker Compose
 
 Compose pulls the published image from `ghcr.io/bonelifer/mympd-podcasts:latest`.
